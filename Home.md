@@ -18,4 +18,5 @@ In this project the tweets written by passengers of American airlines will be us
 
 ### PROJECT WORK PLAN:
 
+[Our Project Work Plan](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Sentiment-Analysis-of-the-Feedback-form-Airplane-Passengers/blob/main/Project_Work_Plan.png)
 ![Project Work Plan](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Sentiment-Analysis-of-the-Feedback-form-Airplane-Passengers/blob/main/Project_Work_Plan.png)
