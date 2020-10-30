@@ -17,4 +17,4 @@ Merve ŞİRİN - 201626404
 
 
 ### PROJECT WORK PLAN:
-![](/Users/mervesirin/Desktop/Ekran Resmi 2020-10-30 15.10.11.png)
+![](file:///C:/Users/USER/Desktop/Project%20Work%20Plan.png)
