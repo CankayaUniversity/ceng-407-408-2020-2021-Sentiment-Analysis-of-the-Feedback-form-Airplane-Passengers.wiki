@@ -15,3 +15,6 @@ In this project the tweets written by passengers of American airlines will be us
 
 Merve ŞİRİN - 201626404
 
+
+### PROJECT WORK PLAN:
+![](/Users/mervesirin/Desktop/Ekran Resmi 2020-10-30 15.10.11.png)
