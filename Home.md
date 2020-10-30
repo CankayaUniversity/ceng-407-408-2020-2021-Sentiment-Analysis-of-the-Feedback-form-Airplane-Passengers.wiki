@@ -11,9 +11,9 @@ In this project the tweets written by passengers of American airlines will be us
 
 ### **GROUP MEMBERS:**
 
-İrem ŞAHİNGÖZ - 201611051
+[İrem ŞAHİNGÖZ](https://github.com/iremsahingoz) - 201611051
 
-Merve ŞİRİN - 201626404
+[Merve ŞİRİN](https://github.com/mervesrn) - 201626404
 
 
 ### PROJECT WORK PLAN:
