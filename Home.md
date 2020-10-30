@@ -18,5 +18,4 @@ Merve ŞİRİN - 201626404
 
 ### PROJECT WORK PLAN:
 
-![](file:///C:/Users/USER/Desktop/Project%20Work%20Plan.png)
-![](file:///C:/Users/USER/Desktop/Project%20Work%20Plan.png)![](file:///C:/Users/USER/Desktop/Project%20Work%20Plan.png)
+![Project Work Plan](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Sentiment-Analysis-of-the-Feedback-form-Airplane-Passengers/blob/main/Project_Work_Plan.png)
