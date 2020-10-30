@@ -17,4 +17,6 @@ Merve ŞİRİN - 201626404
 
 
 ### PROJECT WORK PLAN:
+
 ![](file:///C:/Users/USER/Desktop/Project%20Work%20Plan.png)
+![](file:///C:/Users/USER/Desktop/Project%20Work%20Plan.png)![](file:///C:/Users/USER/Desktop/Project%20Work%20Plan.png)
