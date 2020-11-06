@@ -19,16 +19,17 @@ From passengers perspective however, not all services are at an acceptable level
 
 In this project, _**the tweets written by passengers of American airlines**_ will be used to classify the services as **good**, **bad**, **neutral**. In addition, the co-occurrence of the reactions to these services will be investigates.
 
+### ADVISOR
 
+[Dr. Instructor Roya CHOUPANI](http://www.cankaya.edu.tr/arama/cv_en/Dr.InstructorRoyaCHOUPANI.html)
 
-### **GROUP MEMBERS:**
+### **GROUP MEMBERS**
 
 [İrem ŞAHİNGÖZ](https://github.com/iremsahingoz) - 201611051
 
 [Merve ŞİRİN](https://github.com/mervesrn) - 201626404
 
 
-### PROJECT WORK PLAN:
+### PROJECT WORK PLAN
 
-[Our Project Work Plan](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Sentiment-Analysis-of-the-Feedback-form-Airplane-Passengers/blob/main/Work%20Plan.png)
 ![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Sentiment-Analysis-of-the-Feedback-form-Airplane-Passengers/blob/main/Work%20Plan.png)
