@@ -40,6 +40,8 @@ Social media is generating a large volume of sentiment rich data in the form of 
 
 Sentiment analysis (SA)tells user whether the information about the product is satisfactory or not before they buy it.
 
+![customersentiment](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Sentiment-Analysis-of-the-Feedback-form-Airplane-Passengers/blob/main/customersentiment.gif)
+
 ###  WHAT IS THE SENTIMENT ANALYSIS?
 
 
