@@ -60,7 +60,14 @@ An example for terminologies for Sentiment Analysis is as given below,
 
 * **Polarity** =negative
 
+![gif](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Sentiment-Analysis-of-the-Feedback-form-Airplane-Passengers/blob/main/brand-sentiment-analysis.gif)
+
+
+
+
+
 Sentiment Analysis is a term that include many tasks such as _sentiment extraction_, _sentiment classification_, _subjectivity classification_, _summarization of opinions_ or _opinion spam detection_, among others. 
+
 
 **It aims to analyze people's sentiments, , attitudes, opinions emotions, etc. towards elements such as, products, individuals, topics ,organizations, and services.**
 
