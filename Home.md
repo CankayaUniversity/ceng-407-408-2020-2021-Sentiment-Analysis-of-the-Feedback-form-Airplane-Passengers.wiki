@@ -43,16 +43,25 @@ The words opinion, sentiment, view and belief are used interchangeably but there
 
 * **Opinion:** A conclusion open to dispute (because different experts have different opinions )
 * **View:** Subjective opinion
-* **Belief: ** Deliberate acceptance and intellectual assent
-* **Sentiment:** Opinion representing one„s feelings
+* **Belief:** Deliberate acceptance and intellectual assent
+* **Sentiment:** Opinion representing ones feelings
 
 An example for terminologies for Sentiment Analysis is as given below,
 
-**<SENTENCE> =** The story of the movie was weak and boring <OPINION HOLDER> =<author>
-**<OBJECT> = **<movie>
-**<FEATURE> = **<story>
-**<OPINION >= **<weak><boring>
-**<POLARITY> = **<negative>
+* **SENTENCE** =The story of the movie was weak and boring
 
-Sentiment Analysis is a term that include many tasks such as sentiment extraction, sentiment classification, subjectivity classification, summarization of opinions or opinion spam detection, among others. It aims to analyze people's sentiments, , attitudes, opinions emotions, etc. towards elements such as, products, individuals, topics ,organizations, and services.
+* **OPINION HOLDER** =author
+
+* **OBJECT** =movie
+
+* **FEATURE** =story
+
+* **OPINION** =weak, boring
+
+* **POLARITY** =negative
+
+Sentiment Analysis is a term that include many tasks such as _sentiment extraction_, _sentiment classification_, _subjectivity classification_, _summarization of opinions_ or _opinion spam detection_, among others. 
+
+**It aims to analyze people's sentiments, , attitudes, opinions emotions, etc. towards elements such as, products, individuals, topics ,organizations, and services.**
+
 
