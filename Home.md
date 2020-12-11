@@ -76,4 +76,4 @@ Sentiment Analysis is a term that include many tasks such as _sentiment extracti
 
 **It aims to analyze people's sentiments, , attitudes, opinions emotions, etc. towards elements such as, products, individuals, topics ,organizations, and services.**
 
-
+![twitter](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Sentiment-Analysis-of-the-Feedback-form-Airplane-Passengers/blob/main/big_2x.gif)
