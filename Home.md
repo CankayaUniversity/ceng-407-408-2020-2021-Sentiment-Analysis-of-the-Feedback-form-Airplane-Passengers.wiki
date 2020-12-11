@@ -33,3 +33,26 @@ In this project, _**the tweets written by passengers of American airlines**_ wil
 ### PROJECT WORK PLAN
 
 ![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Sentiment-Analysis-of-the-Feedback-form-Airplane-Passengers/blob/main/Work%20Plan.png)
+
+
+### ** WHAT IS THE SENTIMENT ANALYSIS?**
+
+Sentiment analysis can be defined as a process that automates mining of attitudes, opinions, views and emotions from text, speech, tweets and database sources through Natural Language Processing (NLP). Sentiment analysis involves classifying opinions in text into categories like "positive" or "negative" or "neutral". It's also referred as subjectivity analysis, opinion mining, and appraisal extraction.
+
+The words opinion, sentiment, view and belief are used interchangeably but there are differences between them.
+
+* **Opinion:** A conclusion open to dispute (because different experts have different opinions )
+* **View:** Subjective opinion
+* **Belief: ** Deliberate acceptance and intellectual assent
+* **Sentiment:** Opinion representing one„s feelings
+
+An example for terminologies for Sentiment Analysis is as given below,
+
+**<SENTENCE> =** The story of the movie was weak and boring <OPINION HOLDER> =<author>
+**<OBJECT> = **<movie>
+**<FEATURE> = **<story>
+**<OPINION >= **<weak><boring>
+**<POLARITY> = **<negative>
+
+Sentiment Analysis is a term that include many tasks such as sentiment extraction, sentiment classification, subjectivity classification, summarization of opinions or opinion spam detection, among others. It aims to analyze people's sentiments, , attitudes, opinions emotions, etc. towards elements such as, products, individuals, topics ,organizations, and services.
+
