@@ -65,7 +65,6 @@ An example for terminologies for Sentiment Analysis is as given below,
 
 
 
-
 Sentiment Analysis is a term that include many tasks such as _sentiment extraction_, _sentiment classification_, _subjectivity classification_, _summarization of opinions_ or _opinion spam detection_, among others. 
 
 
