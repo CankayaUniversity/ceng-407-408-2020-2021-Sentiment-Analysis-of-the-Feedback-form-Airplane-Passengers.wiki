@@ -35,7 +35,7 @@ In this project, _**the tweets written by passengers of American airlines**_ wil
 ![](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Sentiment-Analysis-of-the-Feedback-form-Airplane-Passengers/blob/main/Work%20Plan.png)
 
 
-### ** WHAT IS THE SENTIMENT ANALYSIS?**
+###  WHAT IS THE SENTIMENT ANALYSIS?
 
 Sentiment analysis can be defined as a process that automates mining of attitudes, opinions, views and emotions from text, speech, tweets and database sources through Natural Language Processing (NLP). Sentiment analysis involves classifying opinions in text into categories like "positive" or "negative" or "neutral". It's also referred as subjectivity analysis, opinion mining, and appraisal extraction.
 
