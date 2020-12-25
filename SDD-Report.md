@@ -1,1 +1,1 @@
-[https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Sentiment-Analysis-of-the-Feedback-form-Airplane-Passengers/blob/main/SDD_güncel%20(3).pdf](SDD)
+[SDD Report](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Sentiment-Analysis-of-the-Feedback-form-Airplane-Passengers/blob/main/SDD_güncel%20(3).pdf)
