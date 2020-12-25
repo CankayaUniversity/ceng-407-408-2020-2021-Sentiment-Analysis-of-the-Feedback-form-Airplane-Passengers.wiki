@@ -49,24 +49,24 @@ Sentiment analysis can be defined as a process that automates mining of attitude
 
 The words opinion, sentiment, view and belief are used interchangeably but there are differences between them.
 
-* **OPINION:** A conclusion open to dispute (because different experts have different opinions )
-* **VIEW:** Subjective opinion
-* **BELIEF:** Deliberate acceptance and intellectual assent
-* **SENTIMENT:** Opinion representing ones feelings
+_* **OPINION:**_ A conclusion open to dispute (because different experts have different opinions )
+_* **VIEW:** _Subjective opinion
+_* **BELIEF:** _Deliberate acceptance and intellectual assent
+_* **SENTIMENT:**_ Opinion representing ones feelings
 
 An example for terminologies for Sentiment Analysis is as given below,
 
-* **Sentence** =The story of the movie was weak and boring
+* **Sentence** =_The story of the movie was weak and boring_
 
-* **Opinion Holder** =author
+* **Opinion Holder** =_author_
 
-* **Object** =movie
+* **Object** =_movie_
 
-* **Feature** =story
+* **Feature** =_story_
 
-* **Opinion** =weak, boring
+* **Opinion** =_weak, boring_
 
-* **Polarity** =negative
+* **Polarity** =_negative_
 
 ![gif](https://github.com/CankayaUniversity/ceng-407-408-2020-2021-Sentiment-Analysis-of-the-Feedback-form-Airplane-Passengers/blob/main/brand-sentiment-analysis.gif)
 
